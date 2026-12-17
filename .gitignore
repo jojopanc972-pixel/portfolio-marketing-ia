@@ -1,0 +1,5 @@
+# Ne jamais publier la clé API sur GitHub
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/
