@@ -3,7 +3,7 @@
 **Projet TP-PROJ — LLM & IA** · Bachelor Marketing Digital, Data & IA — Efrei Paris
 Numéro étudiant : **20242059**
 
-🔗 **Application en ligne : https://LIEN-A-COMPLETER.streamlit.app**
+🔗 **Application en ligne : https://johany-pancrate-marketing-ia.streamlit.app**
 
 Application **Streamlit** qui réunit mon portfolio interactif, l'analyse d'un jeu de données marketing
 (3 000 campagnes digitales) et une **intelligence artificielle** : un LLM (**Claude**, d'Anthropic)
