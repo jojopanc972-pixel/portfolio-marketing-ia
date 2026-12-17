@@ -51,6 +51,10 @@ except ImportError:                             # si elle n'est pas installée, 
 # On dit à HoloViews de dessiner ses graphiques avec Bokeh
 hv.extension("bokeh")
 
+# On se place dans le dossier de app.py : ainsi le fichier Excel et le logo sont toujours trouvés,
+# même si l'application est lancée depuis un autre dossier
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+
 # Réglages de l'onglet du navigateur : titre, petite icône, et page en pleine largeur (wide)
 # ⚠️ Cette ligne doit être la toute première commande Streamlit du fichier
 st.set_page_config(page_title="Johany Pancrate — Marketing Digital", page_icon="📱", layout="wide")
