@@ -1,0 +1,18 @@
+# Thème de l'application (couleurs et police) — thème SOMBRE
+# ⚠️ Ce fichier doit être dans le sous-dossier .streamlit/ pour être lu par Streamlit
+[theme]
+base = "dark"
+primaryColor = "#F2A541"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#131C2E"
+textColor = "#E6ECF5"
+borderColor = "#24324A"
+baseRadius = "12px"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#0F1829"
+secondaryBackgroundColor = "#131C2E"
+
+[client]
+toolbarMode = "minimal"
